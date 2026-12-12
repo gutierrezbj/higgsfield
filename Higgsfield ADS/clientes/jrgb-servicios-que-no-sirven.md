@@ -5,15 +5,16 @@
 - Campaña / anuncio: «Servicios que no sirven» — serie de 3 anuncios de falso documental, uno por personaje. Empieza el n.º 1: el IT manager cansado.
 - Prefijo de Elements: `@jrgb_`
 - Fecha: 12-12-2026
-- Estado: borrador. Lo marcado PENDIENTE falta por decidir.
+- Estado: borrador (rev. 12-12-2026). Lo marcado PENDIENTE falta por decidir.
+- Cuenta de Instagram: nueva, de marca. Antes de estrenar la serie, 6–9 publicaciones que expliquen qué es JRGB.
 
 ## Qué se vende
-- Producto o servicio: PENDIENTE (qué ofrece JRGB en el cierre del anuncio)
+- Producto o servicio (de jrgblanco.com): «Ingeniero — Que no falle.»: redes, cloud y seguridad, y operaciones gestionadas N1/N2/N3. Propuesta de cierre, PENDIENTE de confirmar.
 - Público: IT managers y responsables de operaciones que sufren proveedores de soporte que no cumplen.
 - **Dolor del público** → OBSTACLE: no hay documentación, el «24x7» no contesta y el «especialista» no resuelve. Quien lo paga es el IT manager.
-- Promesa: PENDIENTE
+- Promesa (de la web): «Que no falle.» PENDIENTE de confirmar.
 - Prueba o detalle real que se puede enseñar: PENDIENTE
-- CTA final: PENDIENTE
+- CTA final (de la web): «Hablemos» → jrgblanco.com / hablamos@jrgblanco.com. PENDIENTE de confirmar.
 
 ## Serie (decidido)
 | N.º | Personaje | Papel | Animal |
@@ -42,14 +43,15 @@ Reglas de la serie: las bromas van contra los servicios malos, nunca contra el I
 | `@jrgb_cpd` | LOCATION | B-roll 1 | pendiente |
 
 ## Marca
-- Colores de marca (HEX): PENDIENTE
+- Colores de marca (HEX, sacados del CSS de jrgblanco.com): brea #0b0b0d · hueso #ede8dd · hueso-2 #d9d2c2 · marino #0d1a2b · marino-2 #16283f · ámbar #f2a81d (acento) · ámbar-2 #ffc94d · ámbar-ink #b56f05 · humo #2a2b31 · gris #6e6f76
+- Tipografías de la web: Archivo (titulares), Fraunces (serif), Inter (texto). Se usan en montaje.
 - Logo / tipografía: se ponen en montaje
 - Tono: humor, sátira de los malos servicios IT
 - Qué NO puede salir: logos ni nombres de proveedores reales; burlas al IT manager
 
 ## Formato
-- Plataforma: PENDIENTE
-- Relación de aspecto: PENDIENTE (depende de la plataforma)
+- Plataforma: Instagram Reels, en una cuenta NUEVA de marca JRGB (no perfiles personales). Usuario: PENDIENTE
+- Relación de aspecto: 9:16 vertical. Los sets se generan ya en 9:16.
 - Duración final: PENDIENTE
 - Estructura: A-roll ___ s + B-roll ___ s
 
